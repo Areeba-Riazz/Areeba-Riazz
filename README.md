@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Areeba-Riazz/Areeba-Riazz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://raw.githubusercontent.com/Areeba-Riazz/Areeba-Riazz/main/assets/header.svg" alt="Hi, I am Areeba Riaz" width="100%">
 
-Here are some ideas to get you started:
+🌸 I'm a CS graduate from FAST NUCES Islamabad who enjoys building full-stack web apps and exploring applied AI. 🌼
+<br>
+[LinkedIn](https://www.linkedin.com/in/areeba-riazz)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,python,fastapi,mongodb,git,postman&theme=light" alt="Tech stack">
+
+<img src="https://raw.githubusercontent.com/Areeba-Riazz/Areeba-Riazz/main/assets/grass.svg" alt="" width="100%">
+
+</div>
