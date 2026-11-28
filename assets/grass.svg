@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 80" width="800" height="80">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 110" width="800" height="110">
   <style>
     .w { animation: s 5s ease-in-out infinite alternate; }
     .w1 { animation-delay: -1s; } .w2 { animation-delay: -2s; }
     .w3 { animation-delay: -3s; } .w4 { animation-delay: -4s; }
     .s { animation: s2 7s ease-in-out infinite alternate; }
     .k { animation: k 7s ease-in-out infinite; }
+    .wl, .wr { animation: fl .45s ease-in-out infinite alternate; }
+    .sp { animation: tw 2.8s ease-in-out infinite; }
     @keyframes s  { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
     @keyframes s2 { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
     @keyframes k  { 0%,100% { transform: scale(.45) rotate(-15deg); } 50% { transform: scale(1) rotate(15deg); } }
+    @keyframes fl { from { transform: scaleX(1); } to { transform: scaleX(.25); } }
+    @keyframes tw { 0%,100% { opacity: 0; transform: scale(.3); } 50% { opacity: 1; transform: scale(1); } }
   </style>
   <defs>
     <g id="f">
@@ -19,36 +23,84 @@
       <circle r="3.5" fill="#FFD66B"/>
     </g>
     <g id="t">
-      <path d="M-4 0 Q-6 -14 -9 -24 Q-2 -14 0 0Z" fill="#8CC76F"/>
-      <path d="M-1 0 Q1 -20 -1 -34 Q5 -18 4 0Z" fill="#6FAF5B"/>
-      <path d="M3 0 Q8 -12 13 -20 Q9 -10 8 0Z" fill="#9AD27F"/>
+      <path d="M-14 0 Q-17 -14 -21 -24 Q-12 -13 -9 0Z" fill="#8CC76F"/>
+      <path d="M-8 0 Q-8 -22 -11 -36 Q-3 -20 -2 0Z" fill="#6FAF5B"/>
+      <path d="M-3 0 Q0 -18 -1 -28 Q6 -14 4 0Z" fill="#9AD27F"/>
+      <path d="M2 0 Q4 -24 3 -40 Q10 -22 9 0Z" fill="#5FA04E"/>
+      <path d="M8 0 Q13 -14 18 -22 Q14 -10 13 0Z" fill="#8CC76F"/>
+      <path d="M12 0 Q17 -18 24 -28 Q19 -12 18 0Z" fill="#6FAF5B"/>
     </g>
   </defs>
 
-  <g transform="translate(20,80)"><g class="w"><use href="#t"/></g></g>
-  <g transform="translate(60,80)"><g class="w w1"><use href="#t"/></g></g>
-  <g transform="translate(100,80)"><g class="w w2"><use href="#t"/></g></g>
-  <g transform="translate(140,80)"><g class="w w3"><use href="#t"/></g></g>
-  <g transform="translate(180,80)"><g class="w w4"><use href="#t"/></g></g>
-  <g transform="translate(220,80)"><g class="w"><use href="#t"/></g></g>
-  <g transform="translate(260,80)"><g class="w w1"><use href="#t"/></g></g>
-  <g transform="translate(300,80)"><g class="w w2"><use href="#t"/></g></g>
-  <g transform="translate(340,80)"><g class="w w3"><use href="#t"/></g></g>
-  <g transform="translate(380,80)"><g class="w w4"><use href="#t"/></g></g>
-  <g transform="translate(420,80)"><g class="w"><use href="#t"/></g></g>
-  <g transform="translate(460,80)"><g class="w w1"><use href="#t"/></g></g>
-  <g transform="translate(500,80)"><g class="w w2"><use href="#t"/></g></g>
-  <g transform="translate(540,80)"><g class="w w3"><use href="#t"/></g></g>
-  <g transform="translate(580,80)"><g class="w w4"><use href="#t"/></g></g>
-  <g transform="translate(620,80)"><g class="w"><use href="#t"/></g></g>
-  <g transform="translate(660,80)"><g class="w w1"><use href="#t"/></g></g>
-  <g transform="translate(700,80)"><g class="w w2"><use href="#t"/></g></g>
-  <g transform="translate(740,80)"><g class="w w3"><use href="#t"/></g></g>
-  <g transform="translate(780,80)"><g class="w w4"><use href="#t"/></g></g>
+  <!-- stems and blooming flowers -->
+  <g transform="translate(110,110)"><g class="s"><path d="M0 0V-50" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-50) scale(.8)"><g class="k"><use href="#f" fill="#F7B6CE"/></g></g></g></g>
+  <g transform="translate(250,110)"><g class="s" style="animation-delay:-2s"><path d="M0 0V-42" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-42) scale(.7)"><g class="k" style="animation-delay:-2s"><use href="#f" fill="#CDB7F0"/></g></g></g></g>
+  <g transform="translate(410,110)"><g class="s" style="animation-delay:-4s"><path d="M0 0V-54" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-54) scale(.9)"><g class="k" style="animation-delay:-4s"><use href="#f" fill="#F7B6CE"/></g></g></g></g>
+  <g transform="translate(570,110)"><g class="s" style="animation-delay:-1s"><path d="M0 0V-44" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-44) scale(.7)"><g class="k" style="animation-delay:-5s"><use href="#f" fill="#CDB7F0"/></g></g></g></g>
+  <g transform="translate(700,110)"><g class="s" style="animation-delay:-3s"><path d="M0 0V-52" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-52) scale(.8)"><g class="k" style="animation-delay:-3s"><use href="#f" fill="#F7B6CE"/></g></g></g></g>
 
-  <g transform="translate(110,80)"><g class="s"><path d="M0 0V-48" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-48) scale(.8)"><g class="k" style="animation-delay:0s"><use href="#f" fill="#F7B6CE"/></g></g></g></g>
-  <g transform="translate(250,80)"><g class="s" style="animation-delay:-2s"><path d="M0 0V-40" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-40) scale(.7)"><g class="k" style="animation-delay:-2s"><use href="#f" fill="#CDB7F0"/></g></g></g></g>
-  <g transform="translate(410,80)"><g class="s" style="animation-delay:-4s"><path d="M0 0V-52" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-52) scale(.9)"><g class="k" style="animation-delay:-4s"><use href="#f" fill="#F7B6CE"/></g></g></g></g>
-  <g transform="translate(570,80)"><g class="s" style="animation-delay:-1s"><path d="M0 0V-42" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-42) scale(.7)"><g class="k" style="animation-delay:-5s"><use href="#f" fill="#CDB7F0"/></g></g></g></g>
-  <g transform="translate(700,80)"><g class="s" style="animation-delay:-3s"><path d="M0 0V-50" stroke="#6FAF5B" stroke-width="1.5"/><g transform="translate(0,-50) scale(.8)"><g class="k" style="animation-delay:-3s"><use href="#f" fill="#F7B6CE"/></g></g></g></g>
+  <!-- dense swaying grass -->
+  <g transform="translate(10,110)"><g class="w"><use href="#t"/></g></g>
+  <g transform="translate(36,110) scale(.8)"><g class="w w1"><use href="#t"/></g></g>
+  <g transform="translate(62,110)"><g class="w w2"><use href="#t"/></g></g>
+  <g transform="translate(88,110)"><g class="w w3"><use href="#t"/></g></g>
+  <g transform="translate(114,110) scale(.8)"><g class="w w4"><use href="#t"/></g></g>
+  <g transform="translate(140,110)"><g class="w"><use href="#t"/></g></g>
+  <g transform="translate(166,110)"><g class="w w1"><use href="#t"/></g></g>
+  <g transform="translate(192,110) scale(.8)"><g class="w w2"><use href="#t"/></g></g>
+  <g transform="translate(218,110)"><g class="w w3"><use href="#t"/></g></g>
+  <g transform="translate(244,110)"><g class="w w4"><use href="#t"/></g></g>
+  <g transform="translate(270,110) scale(.8)"><g class="w"><use href="#t"/></g></g>
+  <g transform="translate(296,110)"><g class="w w1"><use href="#t"/></g></g>
+  <g transform="translate(322,110)"><g class="w w2"><use href="#t"/></g></g>
+  <g transform="translate(348,110) scale(.8)"><g class="w w3"><use href="#t"/></g></g>
+  <g transform="translate(374,110)"><g class="w w4"><use href="#t"/></g></g>
+  <g transform="translate(400,110)"><g class="w"><use href="#t"/></g></g>
+  <g transform="translate(426,110) scale(.8)"><g class="w w1"><use href="#t"/></g></g>
+  <g transform="translate(452,110)"><g class="w w2"><use href="#t"/></g></g>
+  <g transform="translate(478,110)"><g class="w w3"><use href="#t"/></g></g>
+  <g transform="translate(504,110) scale(.8)"><g class="w w4"><use href="#t"/></g></g>
+  <g transform="translate(530,110)"><g class="w"><use href="#t"/></g></g>
+  <g transform="translate(556,110)"><g class="w w1"><use href="#t"/></g></g>
+  <g transform="translate(582,110) scale(.8)"><g class="w w2"><use href="#t"/></g></g>
+  <g transform="translate(608,110)"><g class="w w3"><use href="#t"/></g></g>
+  <g transform="translate(634,110)"><g class="w w4"><use href="#t"/></g></g>
+  <g transform="translate(660,110) scale(.8)"><g class="w"><use href="#t"/></g></g>
+  <g transform="translate(686,110)"><g class="w w1"><use href="#t"/></g></g>
+  <g transform="translate(712,110)"><g class="w w2"><use href="#t"/></g></g>
+  <g transform="translate(738,110) scale(.8)"><g class="w w3"><use href="#t"/></g></g>
+  <g transform="translate(764,110)"><g class="w w4"><use href="#t"/></g></g>
+  <g transform="translate(790,110)"><g class="w"><use href="#t"/></g></g>
+
+  <!-- sparkles -->
+  <g fill="#FFF3B0">
+    <g transform="translate(60,96)"><path class="sp" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+    <g transform="translate(155,88)"><path class="sp" style="animation-delay:-1s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+    <g transform="translate(240,100)"><path class="sp" style="animation-delay:-2s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+    <g transform="translate(335,92)"><path class="sp" style="animation-delay:-.5s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+    <g transform="translate(470,98)"><path class="sp" style="animation-delay:-1.6s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+    <g transform="translate(540,88)"><path class="sp" style="animation-delay:-2.3s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+    <g transform="translate(640,96)"><path class="sp" style="animation-delay:-.8s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+    <g transform="translate(750,92)"><path class="sp" style="animation-delay:-1.9s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
+  </g>
+
+  <!-- butterflies -->
+  <g fill="#F7B6CE">
+    <animateMotion dur="20s" repeatCount="indefinite" path="M80 45 C140 15 200 55 260 35 C320 15 360 50 300 58 C240 66 140 62 80 45Z"/>
+    <g class="wl"><path d="M0 0C-4-9-14-11-13-3C-12 3-6 4 0 1Z"/><path d="M0 1C-5 3-10 8-6 10C-2 11 0 6 0 1Z"/></g>
+    <g class="wr"><path d="M0 0C4-9 14-11 13-3C12 3 6 4 0 1Z"/><path d="M0 1C5 3 10 8 6 10C2 11 0 6 0 1Z"/></g>
+    <ellipse rx=".8" ry="4.5" cy="1" fill="#5B3A4A"/>
+  </g>
+  <g fill="#CDB7F0">
+    <animateMotion dur="24s" repeatCount="indefinite" path="M480 30 C530 8 590 45 640 25 C690 6 710 40 650 52 C590 62 520 56 480 30Z"/>
+    <g class="wl" style="animation-delay:-.2s"><path d="M0 0C-4-9-14-11-13-3C-12 3-6 4 0 1Z"/><path d="M0 1C-5 3-10 8-6 10C-2 11 0 6 0 1Z"/></g>
+    <g class="wr" style="animation-delay:-.2s"><path d="M0 0C4-9 14-11 13-3C12 3 6 4 0 1Z"/><path d="M0 1C5 3 10 8 6 10C2 11 0 6 0 1Z"/></g>
+    <ellipse rx=".8" ry="4.5" cy="1" fill="#5B3A4A"/>
+  </g>
+  <g fill="#FFE08A">
+    <animateMotion dur="16s" repeatCount="indefinite" path="M350 52 C380 30 420 55 450 40 C475 28 440 16 400 26 C370 33 335 42 350 52Z"/>
+    <g class="wl" style="animation-delay:-.3s"><path d="M0 0C-4-9-14-11-13-3C-12 3-6 4 0 1Z"/><path d="M0 1C-5 3-10 8-6 10C-2 11 0 6 0 1Z"/></g>
+    <g class="wr" style="animation-delay:-.3s"><path d="M0 0C4-9 14-11 13-3C12 3 6 4 0 1Z"/><path d="M0 1C5 3 10 8 6 10C2 11 0 6 0 1Z"/></g>
+    <ellipse rx=".8" ry="4.5" cy="1" fill="#5B3A4A"/>
+  </g>
 </svg>
