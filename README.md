@@ -11,7 +11,7 @@
 <br>
 <img src="https://raw.githubusercontent.com/Areeba-Riazz/Areeba-Riazz/main/assets/pill-tools.svg" alt="Frameworks and Tools" height="24" align="absmiddle"> <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,mongodb,git,postman&theme=light" alt="Frameworks icons" height="24" align="absmiddle">
 <br><br>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=3000&pause=1000&color=D9729B&center=true&vCenter=true&width=500&height=26&lines=Probably+fixing+a+bug+right+now...;Turning+coffee+into+code;Building+full-stack+apps+one+commit+at+a+time;It+works+on+my+machine" alt="Typing SVG"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=3000&pause=1000&color=D9729B&center=true&vCenter=true&width=500&height=30&lines=Currently+arguing+with+my+code;Running+on+curiosity+and+questionable+logic;Probably+fixing+a+bug+right+now...;Trying+things+until+something+works;Overthinking+a+simple+solution" alt="Typing SVG"></a>
 <br>
 <img src="https://raw.githubusercontent.com/Areeba-Riazz/Areeba-Riazz/main/assets/grass.svg" alt="" width="800">
 </div>
