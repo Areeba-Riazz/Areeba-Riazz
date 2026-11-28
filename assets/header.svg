@@ -1,16 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 130" width="800" height="130">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 110" width="800" height="110">
   <style>
-    .d { transform-box: fill-box; transform-origin: center; animation: driftA 8s ease-in-out infinite; }
-    .b { animation-name: driftB; animation-duration: 10s; animation-delay: -4s; }
-    .c { animation-duration: 12s; animation-delay: -7s; }
-    @keyframes driftA {
-      0%, 100% { transform: translate(0, 0) rotate(0deg); }
-      50% { transform: translate(16px, -12px) rotate(30deg); }
-    }
-    @keyframes driftB {
-      0%, 100% { transform: translate(0, 0) rotate(0deg); }
-      50% { transform: translate(-14px, 12px) rotate(-35deg); }
-    }
+    .d { animation: a 9s ease-in-out infinite; }
+    .b { animation-name: b; animation-duration: 11s; animation-delay: -4s; }
+    .c { animation-duration: 13s; animation-delay: -7s; }
+    @keyframes a { 0%,100% { transform: translate(0,0) rotate(0deg); } 50% { transform: translate(9px,-7px) rotate(28deg); } }
+    @keyframes b { 0%,100% { transform: translate(0,0) rotate(0deg); } 50% { transform: translate(-8px,7px) rotate(-30deg); } }
   </style>
   <defs>
     <g id="f">
@@ -23,14 +17,14 @@
     </g>
   </defs>
 
-  <g transform="translate(55,35) scale(1.5)"><g class="d"><use href="#f" fill="#F7B6CE"/></g></g>
-  <g transform="translate(150,98) scale(0.9)"><g class="d b"><use href="#f" fill="#CDB7F0"/></g></g>
-  <g transform="translate(240,24) scale(0.8)"><g class="d c"><use href="#f" fill="#F7B6CE"/></g></g>
-  <g transform="translate(330,108) scale(0.7)"><g class="d b"><use href="#f" fill="#CDB7F0"/></g></g>
-  <g transform="translate(480,20) scale(0.9)"><g class="d"><use href="#f" fill="#CDB7F0"/></g></g>
-  <g transform="translate(580,106) scale(1.0)"><g class="d c"><use href="#f" fill="#F7B6CE"/></g></g>
-  <g transform="translate(675,30) scale(0.8)"><g class="d b"><use href="#f" fill="#F7B6CE"/></g></g>
-  <g transform="translate(745,85) scale(1.4)"><g class="d"><use href="#f" fill="#CDB7F0"/></g></g>
+  <g transform="translate(50,30) scale(.8)"><g class="d"><use href="#f" fill="#F7B6CE"/></g></g>
+  <g transform="translate(125,80) scale(.6)"><g class="d b"><use href="#f" fill="#CDB7F0"/></g></g>
+  <g transform="translate(195,28) scale(.55)"><g class="d c"><use href="#f" fill="#F7B6CE"/></g></g>
+  <g transform="translate(610,26) scale(.6)"><g class="d b"><use href="#f" fill="#CDB7F0"/></g></g>
+  <g transform="translate(675,78) scale(.9)"><g class="d"><use href="#f" fill="#F7B6CE"/></g></g>
+  <g transform="translate(745,32) scale(.7)"><g class="d c"><use href="#f" fill="#CDB7F0"/></g></g>
+  <g transform="translate(545,92) scale(.5)"><g class="d b"><use href="#f" fill="#F7B6CE"/></g></g>
 
-  <text x="400" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#D9729B">Hi, I am Areeba Riaz</text>
+  <text x="400" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#D9729B">Hi, I am Areeba Riaz</text>
+  <text x="400" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#B77F9B">welcome to my little garden of code</text>
 </svg>
