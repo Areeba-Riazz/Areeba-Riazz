@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" width="800" height="170">
+  <defs>
+    <g id="f">
+      <ellipse cy="-7" rx="4" ry="7"/>
+      <ellipse cy="-7" rx="4" ry="7" transform="rotate(72)"/>
+      <ellipse cy="-7" rx="4" ry="7" transform="rotate(144)"/>
+      <ellipse cy="-7" rx="4" ry="7" transform="rotate(216)"/>
+      <ellipse cy="-7" rx="4" ry="7" transform="rotate(288)"/>
+      <circle r="3.5" fill="#FFD66B"/>
+    </g>
+  </defs>
+  <rect width="800" height="170" rx="18" fill="#FFF8F3"/>
+  <use href="#f" fill="#F7B6CE" transform="translate(55,40) scale(1.5)"/>
+  <use href="#f" fill="#CDB7F0" transform="translate(130,128) scale(1)"/>
+  <use href="#f" fill="#F7B6CE" transform="translate(255,28) scale(0.8)"/>
+  <use href="#f" fill="#CDB7F0" transform="translate(560,142) scale(0.9)"/>
+  <use href="#f" fill="#F7B6CE" transform="translate(690,36) scale(1.2)"/>
+  <use href="#f" fill="#CDB7F0" transform="translate(750,120) scale(1.4)"/>
+  <text x="400" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#5B3A4A">Hi, I am Areeba Riaz</text>
+  <text x="400" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#8A6A7A">Computer Science graduate · Full-Stack Developer</text>
+</svg>
