@@ -5,13 +5,19 @@
     .w3 { animation-delay: -3s; } .w4 { animation-delay: -4s; }
     .s { animation: s2 7s ease-in-out infinite alternate; }
     .k { animation: k 7s ease-in-out infinite; }
-    .wl, .wr { animation: fl .45s ease-in-out infinite alternate; }
+    .fp { animation: fp 2.6s ease-in-out infinite; }
     .sp { animation: tw 2.8s ease-in-out infinite; }
     @keyframes s  { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
     @keyframes s2 { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
     @keyframes k  { 0%,100% { transform: scale(.45) rotate(-15deg); } 50% { transform: scale(1) rotate(15deg); } }
-    @keyframes fl { from { transform: scaleX(1); } to { transform: scaleX(.25); } }
     @keyframes tw { 0%,100% { opacity: 0; transform: scale(.3); } 50% { opacity: 1; transform: scale(1); } }
+    @keyframes fp {
+      0%,100% { transform: scaleX(1); }
+      6%  { transform: scaleX(.2); }  12% { transform: scaleX(1); }
+      18% { transform: scaleX(.2); }  24% { transform: scaleX(1); }
+      30% { transform: scaleX(.25); } 36% { transform: scaleX(1); }
+      42% { transform: scaleX(.3); }  48% { transform: scaleX(1); }
+    }
   </style>
   <defs>
     <g id="f">
@@ -29,6 +35,18 @@
       <path d="M2 0 Q4 -24 3 -40 Q10 -22 9 0Z" fill="#5FA04E"/>
       <path d="M8 0 Q13 -14 18 -22 Q14 -10 13 0Z" fill="#8CC76F"/>
       <path d="M12 0 Q17 -18 24 -28 Q19 -12 18 0Z" fill="#6FAF5B"/>
+    </g>
+    <g id="hw" stroke="#2E2A3A" stroke-width=".6" stroke-opacity=".55" stroke-linejoin="round">
+      <path d="M0 -1 C4 -12 16 -16 18 -8 C19 -2 10 2 1 1Z"/>
+      <path d="M1 1 C9 3 15 8 11 12 C7 15 2 9 .5 3Z"/>
+      <circle cx="14" cy="-9" r="1.3" fill="#fff" fill-opacity=".85" stroke="none"/>
+      <circle cx="15.5" cy="-5" r="1" fill="#fff" fill-opacity=".85" stroke="none"/>
+      <circle cx="9" cy="9" r="1.1" fill="#fff" fill-opacity=".85" stroke="none"/>
+    </g>
+    <g id="bd">
+      <path d="M-.4 -4.6 Q-2 -8 -3.6 -8.6 M.4 -4.6 Q2 -8 3.6 -8.6" stroke="#3B2A4A" stroke-width=".5" fill="none" stroke-linecap="round"/>
+      <ellipse rx=".9" ry="4.6" cy="1" fill="#3B2A4A"/>
+      <circle r="1.3" cy="-4" fill="#3B2A4A"/>
     </g>
   </defs>
 
@@ -84,23 +102,39 @@
     <g transform="translate(750,92)"><path class="sp" style="animation-delay:-1.9s" d="M0-5L1.2-1.2L5 0L1.2 1.2L0 5L-1.2 1.2L-5 0L-1.2-1.2Z"/></g>
   </g>
 
-  <!-- butterflies -->
-  <g fill="#F7B6CE">
-    <animateMotion dur="20s" repeatCount="indefinite" path="M80 45 C140 15 200 55 260 35 C320 15 360 50 300 58 C240 66 140 62 80 45Z"/>
-    <g class="wl"><path d="M0 0C-4-9-14-11-13-3C-12 3-6 4 0 1Z"/><path d="M0 1C-5 3-10 8-6 10C-2 11 0 6 0 1Z"/></g>
-    <g class="wr"><path d="M0 0C4-9 14-11 13-3C12 3 6 4 0 1Z"/><path d="M0 1C5 3 10 8 6 10C2 11 0 6 0 1Z"/></g>
-    <ellipse rx=".8" ry="4.5" cy="1" fill="#5B3A4A"/>
+  <!-- butterfly 1: sky blue -->
+  <g>
+    <animateMotion dur="28s" repeatCount="indefinite" calcMode="linear" keyPoints="0;.3;.34;.62;.68;1" keyTimes="0;.3;.4;.7;.78;1" path="M70 40 C110 14 150 62 200 38 C240 18 270 56 230 62 C180 70 100 66 70 40Z"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.4s" repeatCount="indefinite"/>
+      <g transform="scale(.9)"><g><animateTransform attributeName="transform" type="rotate" values="-12 0 0;12 0 0;-12 0 0" dur="2.3s" repeatCount="indefinite"/>
+        <g class="fp"><use href="#hw" fill="#6CB8F0"/></g>
+        <g class="fp"><use href="#hw" fill="#6CB8F0" transform="scale(-1 1)"/></g>
+        <use href="#bd"/>
+      </g></g>
+    </g>
   </g>
-  <g fill="#CDB7F0">
-    <animateMotion dur="24s" repeatCount="indefinite" path="M480 30 C530 8 590 45 640 25 C690 6 710 40 650 52 C590 62 520 56 480 30Z"/>
-    <g class="wl" style="animation-delay:-.2s"><path d="M0 0C-4-9-14-11-13-3C-12 3-6 4 0 1Z"/><path d="M0 1C-5 3-10 8-6 10C-2 11 0 6 0 1Z"/></g>
-    <g class="wr" style="animation-delay:-.2s"><path d="M0 0C4-9 14-11 13-3C12 3 6 4 0 1Z"/><path d="M0 1C5 3 10 8 6 10C2 11 0 6 0 1Z"/></g>
-    <ellipse rx=".8" ry="4.5" cy="1" fill="#5B3A4A"/>
+
+  <!-- butterfly 2: monarch orange -->
+  <g>
+    <animateMotion dur="34s" repeatCount="indefinite" calcMode="linear" keyPoints="0;.25;.3;.6;.66;1" keyTimes="0;.3;.4;.7;.78;1" path="M470 34 C520 10 570 52 620 30 C660 12 700 40 660 56 C610 68 510 60 470 34Z"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="1.7s" repeatCount="indefinite"/>
+      <g transform="scale(1)"><g><animateTransform attributeName="transform" type="rotate" values="10 0 0;-10 0 0;10 0 0" dur="2.9s" repeatCount="indefinite"/>
+        <g class="fp" style="animation-delay:-1s"><use href="#hw" fill="#FFA94D"/></g>
+        <g class="fp" style="animation-delay:-1s"><use href="#hw" fill="#FFA94D" transform="scale(-1 1)"/></g>
+        <use href="#bd"/>
+      </g></g>
+    </g>
   </g>
-  <g fill="#FFE08A">
-    <animateMotion dur="16s" repeatCount="indefinite" path="M350 52 C380 30 420 55 450 40 C475 28 440 16 400 26 C370 33 335 42 350 52Z"/>
-    <g class="wl" style="animation-delay:-.3s"><path d="M0 0C-4-9-14-11-13-3C-12 3-6 4 0 1Z"/><path d="M0 1C-5 3-10 8-6 10C-2 11 0 6 0 1Z"/></g>
-    <g class="wr" style="animation-delay:-.3s"><path d="M0 0C4-9 14-11 13-3C12 3 6 4 0 1Z"/><path d="M0 1C5 3 10 8 6 10C2 11 0 6 0 1Z"/></g>
-    <ellipse rx=".8" ry="4.5" cy="1" fill="#5B3A4A"/>
+
+  <!-- butterfly 3: mint turquoise -->
+  <g>
+    <animateMotion dur="22s" repeatCount="indefinite" calcMode="linear" keyPoints="0;.35;.4;.7;.75;1" keyTimes="0;.3;.4;.7;.78;1" path="M340 50 C370 24 410 58 450 36 C480 20 430 14 395 26 C365 36 325 44 340 50Z"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="1.2s" repeatCount="indefinite"/>
+      <g transform="scale(.8)"><g><animateTransform attributeName="transform" type="rotate" values="-8 0 0;14 0 0;-8 0 0" dur="2.6s" repeatCount="indefinite"/>
+        <g class="fp" style="animation-delay:-1.8s"><use href="#hw" fill="#5FD3C4"/></g>
+        <g class="fp" style="animation-delay:-1.8s"><use href="#hw" fill="#5FD3C4" transform="scale(-1 1)"/></g>
+        <use href="#bd"/>
+      </g></g>
+    </g>
   </g>
 </svg>
